@@ -387,3 +387,9 @@ ls -la ~/.claude/hooks/
 # Debug hook execution
 claude --debug
 ```
+
+---
+
+## TODO: Future Hook Ideas
+
+- [ ] **UserPromptSubmit: TMUX Pane & Session Awareness** - Create a hook that injects context about active tmux panes and session state into each user prompt. Could include: current pane layout, running processes in other panes, recent output from background panes, session name/window info.
